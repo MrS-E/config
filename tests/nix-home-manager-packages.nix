@@ -1,7 +1,7 @@
 let
   system = "aarch64-darwin";
   baseNames = [
-    "android-tools" "firefox" "google-chrome" "imhex" "jetbrains-toolbox"
+    "android-tools" "google-chrome" "imhex" "jetbrains-toolbox"
     "kitty" "texliveFull" "meshlab" "mqtt-explorer" "obsidian" "openscad"
     "postman" "proton-pass" "protonmail-bridge" "proton-vpn" "proxyman"
     "slack" "spotify" "thunderbird" "wireshark" "vscodium"
@@ -34,6 +34,8 @@ let
   offset = builtins.length packages - builtins.length expected;
   actual = builtins.genList (i: builtins.elemAt packages (offset + i)) (builtins.length expected);
 in
+assert home.programs.firefox.enable;
+assert home.programs.firefox.configPath == "Library/Application Support/org.nixos.firefox";
 assert home.programs.nextcloud-vfs.enable;
 assert actual == expected;
 true

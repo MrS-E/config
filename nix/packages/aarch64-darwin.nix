@@ -5,7 +5,6 @@ in
 with pkgs;
 [
   android-tools
-  firefox
   google-chrome
   imhex
   jetbrains-toolbox

@@ -2,6 +2,10 @@
 {
   home.stateVersion = "26.05";
 
+  programs.firefox = {
+    enable = true;
+    configPath = "Library/Application Support/org.nixos.firefox";
+  };
   programs.nextcloud-vfs.enable = true;
 
   home.packages =
