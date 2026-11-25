@@ -39,7 +39,6 @@ with pkgs;
   opensc
   openssh
   picocom
-  plantuml
   podlet
   podman
   podman-compose
