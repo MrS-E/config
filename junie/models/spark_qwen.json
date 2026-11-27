@@ -3,7 +3,7 @@
   "id": "qwen3.8-flash-next",
   "apiType": "OpenAICompletion",
   "apiKey": "REDACTED",
-  "maxContextLength": 262144,
+  "maxContextLength": 399360,
   "primaryModel": {
     "id": "qwen3.8-flash-next",
 
