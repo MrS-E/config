@@ -9,7 +9,6 @@
       "postman"
       "proxyman"
       "segger-jlink"
-      "slack"
       "spotify"
     ];
   nixpkgs.config.segger-jlink.acceptLicense = true;

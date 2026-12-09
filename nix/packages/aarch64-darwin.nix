@@ -19,7 +19,6 @@ with pkgs;
   protonmail-bridge
   proton-vpn
   proxyman
-  slack
   spotify
   thunderbird
   wireshark
