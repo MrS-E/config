@@ -4,6 +4,7 @@
   "apiType": "OpenAICompletion",
   "apiKey": "REDACTED",
   "temperature": 0.6,
+  "maxContextLength": 972800,
   "primaryModel": {
     "id": "deepseek/deepseek-v4.1-flash-1017",
     "temperature": 0.3
