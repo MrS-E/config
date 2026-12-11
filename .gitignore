@@ -45,6 +45,7 @@ Nextcloud/*
 junie/*
 !junie/junie-json-filter.py
 !junie/settings.json
+!junie/sandbox.json
 !junie/junie-local-install.sh
 !junie/config.json
 !junie/*.md

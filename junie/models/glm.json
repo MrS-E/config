@@ -1,18 +1,14 @@
 {
   "baseUrl": "https://openrouter.ai/api/v1/chat/completions",
-  "id": "z-ai/glm-5.3",
+  "id": "z-ai/glm-5.4",
   "apiType": "OpenAICompletion",
   "apiKey": "REDACTED",
   "temperature": 0.7,
   "maxContextLength": 999424, 
-  "fasterModel": {
-    "id": "z-ai/glm-5.3-flash",
-    "temperature": 0.5
-  },
   "extraBody": {
     "provider": {
       "sort": "price",
-      "preferred_min_throughput": 30,
+      "preferred_min_throughput": 100,
       "data_collection": "deny",
       "allow_fallbacks": true
     },
