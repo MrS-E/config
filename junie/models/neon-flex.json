@@ -1,0 +1,20 @@
+{
+  "baseUrl": "https://openrouter.ai/api/v1/chat/completions",
+  "apiType": "OpenAICompletion",
+  "id": "google/gemini-4-neon",
+  "apiKey": "REDACTED",
+  "displayName": "Gemini 4 Neon (Flex)",
+  "primaryModel": {
+    "id": "google/gemini-4-neon",
+    "efforts": ["low", "medium", "high", "xhigh"],
+    "defaultEffort": "medium",
+    "extraBody": {
+      "service_tier": "flex"
+    }
+  },
+  "fasterModel": {
+    "id": "google/gemini-4-hydrogen",
+    "efforts": ["low"],
+    "defaultEffort": "low"
+  }
+}
