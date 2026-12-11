@@ -2,9 +2,8 @@
     "github-JetBrains-junie-extensions": {
         "url": "https://github.com/JetBrains/junie-extensions",
         "extensions": [
-            "android-engineer",
-            "kotlin-engineer",
-            "java-engineer"
+            "java-engineer",
+            "kotlin-engineer"
         ],
         "source": {
             "type": "git",
