@@ -1,7 +1,7 @@
 {
-  "baseUrl": "https://openrouter.ai/api/v1/responses",
+  "baseUrl": "https://openrouter.ai/api/v1/chat/completions",
   "id": "moonshotai/kimi-k3",
-  "apiType": "OpenAIResponses",
+  "apiType": "OpenAICompletion",
   "apiKey": "REDACTED",
   "temperature": 0.7,
   "fasterModel": {
